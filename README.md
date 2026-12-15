@@ -1,45 +1,51 @@
-# 蜗牛 · 爆款推文工坊
+<h1 align="center">
+  <img src="assets/brand-kit/02-github-cover.png" width="960" alt="蜗牛 · 爆款推文工坊">
+</h1>
 
-![蜗牛举着推文卡片，旁边是工坊的编辑流程：素材分流、三版成稿、原文核对。](assets/brand-kit/02-github-cover.png)
+<p align="center"><strong>把项目链接和随手记下的想法，写成你愿意发给朋友的中文推文。</strong></p>
 
-[![开头库 19 类 · 96 组](https://img.shields.io/badge/%E5%BC%80%E5%A4%B4%E5%BA%93-19%20%E7%B1%BB%20%C2%B7%2096%20%E7%BB%84-2271b5?style=flat)](skills/snail-viral-post/references/hooks.md) [![X 发布偏好](https://img.shields.io/badge/X-%E5%8F%91%E5%B8%83%E5%81%8F%E5%A5%BD-527331?style=flat)](skills/snail-viral-post/references/publishing.md) [![Python 校验 零依赖](https://img.shields.io/badge/Python%20%E6%A0%A1%E9%AA%8C-%E9%9B%B6%E4%BE%9D%E8%B5%96-b05212?style=flat)](scripts/lint_tweet.py) [![License MIT](https://img.shields.io/badge/License-MIT-4b5969?style=flat)](LICENSE)
+<p align="center">
+  <a href="#怎么用">看一次试写</a>　·　<a href="#装好就能开写">安装工坊</a>　·　<a href="README.en.md" lang="en">English</a>
+</p>
 
-把项目链接或你想写的内容发给蜗牛工坊，它会先挑出一个值得分享的亮点，再从 **19 类、96 组爆款开头**里选写法。它会去掉「重磅上线」「全面赋能」这类 AI 套话，把推文写得像你在跟朋友分享一个好东西。
-
-[怎么用](#怎么用) · [安装](#装好就能开写) · [96 组开头库](skills/snail-viral-post/references/hooks.md) · [English](README.en.md)
+蜗牛工坊先从素材里挑出一个值得告诉朋友的细节，再从 **19 类、96 组爆款开头**里试写。一个容易漏看的字、一步终于省掉的操作，都值得单独写一条。用这些细节换掉「重磅上线」一类的 AI 套话，留下你平时说话的口气。
 
 ## 怎么用
 
-装好后，打开助手，贴上链接或素材，直接说：
+装好后，打开助手，贴项目链接，或者直接说说这个工具能做什么。
 
-> 帮我用蜗牛爆款推文工坊给这个项目写条推文。〈贴项目链接〉
+> 帮我用蜗牛爆款推文工坊写一下这个工具。把修改前后的两版文案贴进去，它会把改过的字标出来。
 
-也可以把工具介绍贴过去，说「帮我写条推文，把这个工具推荐给朋友」。工坊会给你 **3 条不同风格的推文**，挑一条最像你平时说话的就行。
+工坊会给你三条不同风格的推文。拿这款工具举例，单看开头就能选出你想发的那一条。
 
-想看别的写法，直接说「再换几种风格」。
+<p align="center">
+  <img src="assets/opening-proofs.png" width="680" alt="三种开头节选。从场景写：两份文件都叫「最终版」，到底改了哪句？从用法写：把两版文案贴进去，改过的字就亮了。从反差写：「可以公开」和「不可以公开」，只差一个字。">
+</p>
 
-只想改一句或一段，也可以点名改：「第二版第一句太像广告了，换个自然点的开头。」或者「第三版最后一段有点啰嗦，帮我缩成一句，其他地方就用原稿。」
+**想换个风格**　直接回「再换几种风格，来一版更随意的。」
+
+**只改一句或一段**　「留第三版。第一句我喜欢，把最后一段缩成一句，其他地方照旧。」
 
 ## 装好就能开写
+
+先克隆仓库，再点开你用的客户端，在仓库根目录运行对应命令。
 
 ```sh
 git clone https://github.com/hiSevencc/snail-post.git
 cd snail-post
 ```
 
-在仓库根目录选自己的客户端。以下命令适用于 macOS、Linux 和 Git Bash。
-
-| 客户端 | 安装范围 | 复制这一行 |
-| --- | --- | --- |
-| Codex | 当前项目 | `mkdir -p .agents/skills && cp -R skills/snail-viral-post .agents/skills/` |
-| Claude Code | 个人目录 | `mkdir -p ~/.claude/skills && cp -R skills/snail-viral-post ~/.claude/skills/` |
-| Gemini CLI | 个人目录 | `mkdir -p ~/.gemini/skills && cp -R skills/snail-viral-post ~/.gemini/skills/` |
-| Cursor | 当前项目 | `mkdir -p .cursor/skills && cp -R skills/snail-viral-post .cursor/skills/` |
-
 <details>
-<summary>Windows PowerShell 安装命令</summary>
+<summary><strong>Codex</strong> · 当前项目</summary>
 
-以下装到当前项目的 Codex。其他客户端对应的目标目录见上表。
+macOS / Linux / Git Bash
+
+```sh
+mkdir -p .agents/skills
+cp -R skills/snail-viral-post .agents/skills/
+```
+
+Windows PowerShell
 
 ```powershell
 $dest = ".agents/skills"
@@ -49,4 +55,68 @@ Copy-Item -LiteralPath skills/snail-viral-post -Destination $dest -Recurse -Forc
 
 </details>
 
-[回到「怎么用」](#怎么用) · [完整安装指南](docs/install.md) · [贡献一个开头](CONTRIBUTING.md)
+<details>
+<summary><strong>Claude Code</strong> · 个人目录</summary>
+
+macOS / Linux / Git Bash
+
+```sh
+mkdir -p ~/.claude/skills
+cp -R skills/snail-viral-post ~/.claude/skills/
+```
+
+Windows PowerShell
+
+```powershell
+$dest = "$HOME/.claude/skills"
+New-Item -ItemType Directory -Force $dest | Out-Null
+Copy-Item -LiteralPath skills/snail-viral-post -Destination $dest -Recurse -Force
+```
+
+</details>
+
+<details>
+<summary><strong>Gemini CLI</strong> · 个人目录</summary>
+
+macOS / Linux / Git Bash
+
+```sh
+mkdir -p ~/.gemini/skills
+cp -R skills/snail-viral-post ~/.gemini/skills/
+```
+
+Windows PowerShell
+
+```powershell
+$dest = "$HOME/.gemini/skills"
+New-Item -ItemType Directory -Force $dest | Out-Null
+Copy-Item -LiteralPath skills/snail-viral-post -Destination $dest -Recurse -Force
+```
+
+</details>
+
+<details>
+<summary><strong>Cursor</strong> · 当前项目</summary>
+
+macOS / Linux / Git Bash
+
+```sh
+mkdir -p .cursor/skills
+cp -R skills/snail-viral-post .cursor/skills/
+```
+
+Windows PowerShell
+
+```powershell
+$dest = ".cursor/skills"
+New-Item -ItemType Directory -Force $dest | Out-Null
+Copy-Item -LiteralPath skills/snail-viral-post -Destination $dest -Recurse -Force
+```
+
+</details>
+
+装好后，在项目里打开新会话就能[开始试写](#怎么用)。
+
+---
+
+[浏览开头库](skills/snail-viral-post/references/hooks.md) · [完整安装指南](docs/install.md) · [贡献一个开头](CONTRIBUTING.md) · [MIT 许可](LICENSE)
