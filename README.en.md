@@ -1,6 +1,6 @@
-# Snail Viral Post Workshop
+# 蜗牛爆文 (Snail Post)
 
-![Workshop cover with the snail mascot holding a post](assets/brand-kit/02-github-cover.png)
+<img src="assets/brand-kit/01-avatar.png" width="144" alt="The Snail Post mascot holding an X post">
 
 [简体中文](README.md) · **English**　|　[Installation](docs/install.md) · [Sample drafts](examples/open-source/README.md) · [Hook library](skills/snail-viral-post/references/hooks.md)
 

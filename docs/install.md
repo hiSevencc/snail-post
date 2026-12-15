@@ -1,5 +1,12 @@
 # 安装 / Installation
 
+克隆蜗牛爆文 / Clone Snail Post
+
+~~~sh
+git clone https://github.com/hiSevencc/snail-post.git
+cd snail-post
+~~~
+
 Skill 本体在 `skills/snail-viral-post/`。整目录复制可保留开头库、发布偏好、合作写作指南和图标。写稿由你使用的 Agent 完成。Python 仅供仓库里的可选格式检查器使用。
 
 Copy the entire skill folder into the skills directory of your client. The examples and the optional Python CLI stay in the downloaded repository.
