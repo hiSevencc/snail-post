@@ -1,10 +1,12 @@
-# 蜗牛爆文 (Snail Post)
+# Snail Viral Post Workshop
 
-<img src="assets/brand-kit/01-avatar.png" width="144" alt="The Snail Post mascot holding an X post">
+![Workshop cover with the snail mascot holding a post](assets/brand-kit/02-github-cover.png)
 
 [简体中文](README.md) · **English**　|　[Installation](docs/install.md) · [Sample drafts](examples/open-source/README.md) · [Hook library](skills/snail-viral-post/references/hooks.md)
 
-An open-source editing skill for people who write about tools, AI workflows and partnerships on X in Chinese. Give it a README, release note or campaign brief. It drafts three posts for different readers, with a source excerpt and a specific screenshot suggestion under each one. Chinese is the default. You can request English, bilingual copy, a single post or a long-form article.
+What would make you send this to a friend? Snail Viral Post Workshop helps people write Chinese X posts in that voice. Give it a project link, a campaign brief or a half-written thought. It looks for the detail a reader can use, then draws on 96 opening patterns across 19 categories. If cutting “Huge news!” leaves the opening with nothing to say, it tries again.
+
+By default you get three drafts with different angles. Each comes with a source excerpt and a suggestion for exactly what to screenshot. You can also ask for English, bilingual copy, a single post or a long-form article.
 
 ## What changes on the page?
 

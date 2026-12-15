@@ -1,6 +1,6 @@
 # 素材单 · 发稿前查一遍格式
 
-这份素材单依据项目自带的 [lint_tweet.py](../../scripts/lint_tweet.py) 编写。示例命令在仓库根目录运行，Windows 可将 `python` 换成 `py -3`。
+这份素材单依据工坊自带的 [lint_tweet.py](../../scripts/lint_tweet.py) 编写。示例命令在仓库根目录运行，Windows 可将 `python` 换成 `py -3`。
 
 ## 编辑给的材料
 

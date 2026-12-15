@@ -1,5 +1,5 @@
 interface:
-  display_name: "蜗牛爆文"
+  display_name: "蜗牛 · 爆款推文工坊"
   short_description: "从项目文档或合作简报写三版中文推文，每版附原文摘录和取图建议"
   icon_small: "./assets/avatar.png"
   icon_large: "./assets/avatar.png"

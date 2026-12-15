@@ -1,20 +1,22 @@
-# 蜗牛爆文
+# 蜗牛 · 爆款推文工坊
 
-<img src="assets/brand-kit/01-avatar.png" width="112" alt="蜗牛举着一张挤满评论和点赞的推文卡片">
+![蜗牛举着推文卡片，旁边是工坊的编辑流程：素材分流、三版成稿、原文核对。](assets/brand-kit/02-github-cover.png)
 
 [![开头库 19 类 · 96 组](https://img.shields.io/badge/%E5%BC%80%E5%A4%B4%E5%BA%93-19%20%E7%B1%BB%20%C2%B7%2096%20%E7%BB%84-2271b5?style=flat)](skills/snail-viral-post/references/hooks.md) [![X 发布偏好](https://img.shields.io/badge/X-%E5%8F%91%E5%B8%83%E5%81%8F%E5%A5%BD-527331?style=flat)](skills/snail-viral-post/references/publishing.md) [![Python 校验 零依赖](https://img.shields.io/badge/Python%20%E6%A0%A1%E9%AA%8C-%E9%9B%B6%E4%BE%9D%E8%B5%96-b05212?style=flat)](scripts/lint_tweet.py) [![License MIT](https://img.shields.io/badge/License-MIT-4b5969?style=flat)](LICENSE)
 
-**删掉「好家伙」，这条推文还剩什么值得读？**
+**写推文之前，先想想这事你会怎么跟朋友说。**
 
-蜗牛爆文是给中文 X 创作者用的开源写作 Skill。把项目链接、活动简报，甚至群里打了一半的话丢给它。它会从 **19 类、96 组开头**里选切口，默认写出三篇可以单独发的推文。
+蜗牛工坊是给中文 X 创作者用的开源写作 Skill，专门帮你去掉推文里的 AI 味。拿仓库里的模拟活动举例。简报到了 AI 手里，很容易变成「重磅活动，赋能创作者」。可要是发给一个正愁标题的朋友，你多半会说：「你上次卡在标题上的那篇稿子，要不要拿去试试？报名只交原标题和前两段，编辑会挑三篇给建议。」[看这份简报](examples/partnership/source.md)
 
-写开源工具，挑一步别人看完就能试的操作。赶上热点想辟谣，就把流传最广的那句话和一手原文摆在一起。你挑最像自己口气的那篇，复制正文。稿子底下附着原句和出处，连配图该截哪一屏都标好了。
+工坊先在素材里找这个亮点，再从 **19 类、96 组爆款开头**里挑合适的写法。有账可算，就把差价摆出来；有个容易漏看的条件，就像提醒朋友一样先说一句。删掉「好家伙」「太炸了」，剩下的细节还能让人想读第二句，这个开头才留。
+
+把链接、合作简报或随手记的观点发给它，默认会收到三篇不同角度的推文。挑最像自己口气的那篇，正文可以直接复制。原句、出处和配图该截哪一屏，都在稿子下面。
 
 [安装试写](#装好就能开写) · [翻 96 组开头](skills/snail-viral-post/references/hooks.md) · [看三版合作稿](examples/partnership/README.md) · [English](README.en.md)
 
 ## 同一份 Whisper 文档，两种开头
 
-| 普通 AI 常见写法（示意） | 蜗牛爆文写给做字幕的人 |
+| 普通 AI 常见写法（示意） | 蜗牛工坊写给做字幕的人 |
 | --- | --- |
 | Whisper 凭借强大的多语言能力，全面赋能内容创作者，轻松实现高效转写与翻译。 | 明明选了翻译，怎么出来的还是中文？如果你用的是 Whisper 的 turbo 模型，连翻译参数都填对了，也会拿到原语言的文字。 |
 

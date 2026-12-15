@@ -1,6 +1,6 @@
 # 安装 / Installation
 
-克隆蜗牛爆文 / Clone Snail Post
+克隆仓库 / Clone the repository
 
 ~~~sh
 git clone https://github.com/hiSevencc/snail-post.git
