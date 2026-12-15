@@ -1,0 +1,24 @@
+name: Check drafts
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test the linter
+        run: python -m unittest discover -s tests -v
+      - name: Check all six example posts
+        shell: bash
+        run: |
+          for example in open-source partnership; do
+            for post in post.txt post-2.txt post-3.txt; do
+              file="examples/$example/$post"
+              echo "Checking $file"
+              python scripts/lint_tweet.py --strict "$file"
+            done
+          done

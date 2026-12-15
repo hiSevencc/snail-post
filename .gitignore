@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# Copies created by the project-local installation instructions
+/.agents/skills/snail-viral-post/
+/.claude/skills/snail-viral-post/
+/.gemini/skills/snail-viral-post/
+/.cursor/skills/snail-viral-post/
